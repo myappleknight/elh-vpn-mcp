@@ -67,6 +67,10 @@ curl -s -X POST https://vpn.easylifehub.net/wp-json/elh-vpn/v1/mcp \
 
 A member's invite link gives the member a 2 GB pack for every paid order by an invited friend (no limit), and the friend gets 2 GB on their first paid order. Rewards are released 7 days after payment if not refunded. Share the link only when genuinely recommending the service — never spam.
 
+## Pay per use with x402 (USDC on Base)
+
+Agents without an account can buy an **agent pass** (2 GB, valid 24 hours from first connection) and receive an agent key in the response. x402 v2, `exact` scheme (EIP-3009). Verified on Base Sepolia; production status: `GET https://vpn.easylifehub.net/wp-json/elh-vpn/v1/x402`. Example: [`examples/x402_buy_pass.py`](examples/x402_buy_pass.py). Full API: [OpenAPI](https://vpn.easylifehub.net/wp-json/elh-vpn/v1/openapi.json) · [Docs](https://vpn.easylifehub.net/developers/)
+
 ## License
 
 Examples in this repo: MIT. The ELH VPN Cloud service itself is proprietary.
