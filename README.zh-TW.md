@@ -44,6 +44,10 @@
 
 好友透過會員的邀請連結註冊後，每付款一次，會員獲得 2 GB 卡包（無上限）；好友第一次付款也獲得 2 GB。付款 7 天後未退款才發放。請只在真心推薦時分享，切勿濫發。
 
+## x402 按次付款（USDC on Base）
+
+沒有帳號的 AI 代理人可以直接用 USDC 購買「代理人通行卡」（2GB，首次連線起 24 小時），回應會給一把代理人金鑰。x402 v2、`exact`（EIP-3009）。已在 Base Sepolia 測試網驗收；正式站是否開放：`GET https://vpn.easylifehub.net/wp-json/elh-vpn/v1/x402`。範例：[`examples/x402_buy_pass.py`](examples/x402_buy_pass.py)。完整 API：[OpenAPI](https://vpn.easylifehub.net/wp-json/elh-vpn/v1/openapi.json)・[說明頁](https://vpn.easylifehub.net/developers/)
+
 ## 授權
 
 本專案範例程式採 MIT 授權；ELH VPN Cloud 服務本身為專有服務。
