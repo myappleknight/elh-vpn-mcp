@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.myappleknight/elh-vpn-cloud",
   "title": "ELH VPN Cloud",
-  "description": "Let AI agents open short-lived, capped HTTPS proxy sessions on a member's own prepaid VPN data.",
-  "version": "0.8.3",
+  "description": "AI agents open capped HTTPS proxy sessions; pay per use in USDC on Base (x402) or member data.",
+  "version": "0.9.45",
   "websiteUrl": "https://vpn.easylifehub.net",
   "repository": {
     "url": "https://github.com/myappleknight/elh-vpn-mcp",
@@ -16,7 +16,7 @@
       "headers": [
         {
           "name": "Authorization",
-          "description": "Bearer <agent key starting with elh_ak_>, created by the member in the member center. Not needed for get_plans / get_regions.",
+          "description": "Bearer <agent key starting with elh_ak_>: from the member center, or bought with x402 (0.99 USDC on Base) at POST /x402/agent-pass. Not needed for get_plans / get_regions.",
           "isRequired": false,
           "isSecret": true
         }
