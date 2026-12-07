@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Buy an ELH VPN Cloud agent pass with x402 (USDC, exact scheme, EIP-3009).
 
-Status: x402 is verified on Base Sepolia; check whether the production site has it enabled:
+Status: live on Base mainnet (0.99 USDC per pass, real money). Check the current offer:
     curl -s https://vpn.easylifehub.net/wp-json/elh-vpn/v1/x402
 
 Usage:

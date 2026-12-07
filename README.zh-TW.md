@@ -46,7 +46,7 @@
 
 ## x402 按次付款（USDC on Base）
 
-沒有帳號的 AI 代理人可以直接用 USDC 購買「代理人通行卡」（2GB，首次連線起 24 小時），回應會給一把代理人金鑰。x402 v2、`exact`（EIP-3009）。已在 Base Sepolia 測試網驗收；正式站是否開放：`GET https://vpn.easylifehub.net/wp-json/elh-vpn/v1/x402`。範例：[`examples/x402_buy_pass.py`](examples/x402_buy_pass.py)。完整 API：[OpenAPI](https://vpn.easylifehub.net/wp-json/elh-vpn/v1/openapi.json)・[說明頁](https://vpn.easylifehub.net/developers/)
+沒有帳號的 AI 代理人可以直接用 USDC 購買「代理人通行卡」（2GB，首次連線起 24 小時），回應會給一把代理人金鑰。x402 v2、`exact`（EIP-3009）。**2026-12-07 起已在 Base 主網開放**：每張 0.99 USDC，收款地址 `0x485A1D8351856c93FA7F42c5da9666B1382f5395`，經 Coinbase CDP facilitator 結算（買方不需 ETH 手續費）。報價：`GET https://vpn.easylifehub.net/wp-json/elh-vpn/v1/x402`。範例：[`examples/x402_buy_pass.py`](examples/x402_buy_pass.py)。完整 API：[OpenAPI](https://vpn.easylifehub.net/wp-json/elh-vpn/v1/openapi.json)・[說明頁](https://vpn.easylifehub.net/developers/)
 
 ## 授權
 

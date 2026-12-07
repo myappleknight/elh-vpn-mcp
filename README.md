@@ -69,7 +69,7 @@ A member's invite link gives the member a 2 GB pack for every paid order by an i
 
 ## Pay per use with x402 (USDC on Base)
 
-Agents without an account can buy an **agent pass** (2 GB, valid 24 hours from first connection) and receive an agent key in the response. x402 v2, `exact` scheme (EIP-3009). Verified on Base Sepolia; production status: `GET https://vpn.easylifehub.net/wp-json/elh-vpn/v1/x402`. Example: [`examples/x402_buy_pass.py`](examples/x402_buy_pass.py). Full API: [OpenAPI](https://vpn.easylifehub.net/wp-json/elh-vpn/v1/openapi.json) · [Docs](https://vpn.easylifehub.net/developers/)
+Agents without an account can buy an **agent pass** (2 GB, valid 24 hours from first connection) and receive an agent key in the response. x402 v2, `exact` scheme (EIP-3009). **Live on Base mainnet** since 2026-12-07: 0.99 USDC per pass, paid to `0x485A1D8351856c93FA7F42c5da9666B1382f5395`, settled through the Coinbase CDP facilitator (no gas needed by the buyer). Offer: `GET https://vpn.easylifehub.net/wp-json/elh-vpn/v1/x402`. Example: [`examples/x402_buy_pass.py`](examples/x402_buy_pass.py). Full API: [OpenAPI](https://vpn.easylifehub.net/wp-json/elh-vpn/v1/openapi.json) · [Docs](https://vpn.easylifehub.net/developers/)
 
 ## License
 
